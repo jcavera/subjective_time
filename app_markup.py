@@ -412,10 +412,19 @@ k_directions = [ "north", "north by northeast", "northeast", "east by northeast"
 
 def sub_subproc_G (s, coord, item):
     if (s == ""): return ("")                                           ## safety check
-    la = float(item[4:6]) + (float(item[6:9]) / 1000.0)                 ## fetch target (lat, lon)
-    if (item[3] == '-'): la = -1 * la
-    lo = float(item[11:14]) + (float(item[14:]) / 1000.0)
-    if (item[10] == '-'): lo = -1 * lo
+def sub_subproc_G (s, coord, item):
+    if (s == ""): return ("")                                           ## safety check
+    if (item[9] == 'x')                                                 ## if the lat == xxxxx ...
+        la = coord.lat                                                  ##  use the current latitude
+    else                                                                ## otherwise...
+        la = float(item[4:6]) + (float(item[6:9]) / 1000.0)             ##  fetch target latitude
+        if (item[3] == '-'): la = -1 * la                               ##  and make it negative if needed
+        
+    if (item[16] == 'x')                                                ## if the lon == xxxxxx ...
+        lo = coord.lon                                                  ##  use the current longitude
+    else                                                                ## otherwise...
+        lo = float(item[11:14]) + (float(item[14:]) / 1000.0)           ##  fetch target longitude
+        if (item[10] == '-'): lo = -1 * lo                              ##  and make it negative if needed
     
     heading  = app_numeric.gps_dir_deg_rhumb(coord.lat, coord.lon, la, lo)  ## compute distance and direction from target (lat, lon)
     distance = app_numeric.gps_dist_km_rhumb(coord.lat, coord.lon, la, lo)
