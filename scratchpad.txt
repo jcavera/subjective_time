@@ -15,7 +15,7 @@ Add new pictures for:
 - Kevin Kelly (~ 0557)                   - Doctor Seuss (~ 0351|~ 0575)
 - The Imaginary Foundation (~ 0543)
 
-HW targets from Waveshare (all have ESP32-S3R8, 8MB PSRAM, 16MB flash):
+HW targets from Waveshare (all have ESP32-S3R8, 8MB PSRAM, 16MB flash unless noted):
     Model                           Size    pixels      Interface   Display Touch
     ESP32-S3-Touch-AMOLED-1.75-B    1.75    466 × 466   QSPI        CO5300  CST9217
     ESP32-S3-Touch-AMOLED-1.75      1.75    466 × 466   QSPI        CO5300  CST9217
@@ -30,14 +30,51 @@ HW targets from Waveshare (all have ESP32-S3R8, 8MB PSRAM, 16MB flash):
     ESP32-S3-Touch-LCD-1.46B        1.46    412 × 412   QSPI        SPD2010 SPD2010
     ESP32-S3-Touch-LCD-1.46         1.46    412 × 412   QSPI        SPD2010 SPD2010
     ESP32-S3-ePaper-1.69-ER2        1.69    400 x 400   SPI         eInk    none  (32MB flash)
+    ESP32-P4-WIFI6-Touch-LCD-3.4C   3.4     800 x 800   MIPI        MIPI    (32MB flash)
 
 *** rebaseline voyager 1 distance to one light day on 2026-11-18
 *** last full weekend of July: gilroy garlic festival
 *** Macro for advent? Then remove "advent" from macro.txt and replace with the macro.
 
+1075  Latin: one day we'll look back on this and smile
+
 Byte Number: 1111112222222222333333333344444444445555555555666666666677777777778888888888999999999900000000001111111111222222222233333
 12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234
 
+!M=9,d=28 (a-1924) a douglas world cruiser completed its first circumnavigation ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+(a-1270) the fall of the zagwe dynasty ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(a-1913) the scramble for africa ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(a-1920) the fall of the dervish state ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(a-1963) the golden age of hollywood ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(a-445) the passing of lex de conubio patrum et plebis ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+(a-449) the establisment of the twelve tables ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+<?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<G=+14132,+038720 king ezana's stele ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<R=2-20 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<R=2-20 <?years|months|days|hours|minutes|seconds to go ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+a better world is at hand ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+a quiet day ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+fifty six hundred years since the writing/of the first known breakup letter ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $lnf
+haec olim meminisse iuvabit ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1075
+i have shed my skin so many times/that the graveyards must be full/of all the people i used to be ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+if you judged a tree in winter/you'd never believe in spring ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+in the midst of a lonely midwestern highway/a billboard says something is happening ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+make mistakes that give you stories/take chances that make you nervous/say yes to things that make your life/a little bigger ~~~~~~~~~
+meet me in the middle says the unjust man/you take a step toward him/he takes a step back/meet me in the middle says the unjust man ~~
+on the days that you can only remember/what you got wrong/borrow my memories of you/it's mostly you laughing ~~~~~~~~~~~~~~~~~~~~~~~~~
+only <R=2-20 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+only <R=2-20 <?years|months|days|hours|minutes|seconds to go ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+prior to an example of the poincare recurrence paradox ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+somewhere someone is telling the story/of the worst year of their life/and you are the good part ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+twelve hundred years since angus macfife the first/established the kingdom of dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
+twelve hundred years until angus macfife the twenty third/establishes the kingdom of space dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
+what is not meant for you will disappoint you/a thousand times/until you understand its meaning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+yes the hell and yes the wars and wreckage/but you cannot save a life if you are broken/you are not betraying anyone by choosing joy ~
+you are dangerous when you make art/because when you find your crack in the concrete/your flowers can no longer be stopped ~~~~~~~~~~~
+you are not in trouble and/no one is mad at you ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Byte Number: 1111112222222222333333333344444444445555555555666666666677777777778888888888999999999900000000001111111111222222222233333
 12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234
