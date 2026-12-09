@@ -60,7 +60,7 @@ tooth fairy _t;linus pauling _t;scouse _t;public sleeping _t;floral design _t;ka
 here's an extra _t for you;leap _t;bonus _t;time refund _t;saul williams' _v;disting;augusta savage's _v;the _L _t of <M ~~~~~~~ 02-29
 _x david's _t;_l womens history _8;compliment _t;pig _t;#0 discrimination _t;(a-1954) castle bravo;the _s _t of <M ;_U futures _t ~ 01
 fun facts _F names _t;old stuff _t;teen mental health _t;banana cream pie _t;disting;doctor seuss' _v;read across america _t ~~~ 03-02
-what if dogs and cats had opposable thumbs?;canadian bacon _t;hina matsuri;_u wildlife _t;_u hearing _t;georg cantor's _v ~~~~~~ 03-03
+what if dogs and cats had opposable thumbs? / ;canadian bacon _t;hina matsuri;_u wildlife _t;_u hearing _t;georg cantor's _v ~~~ 03-03
 march forth;marching band _t;grammar _t;music _t;pound cake _t;verb _t;george gamow's _v;(a-1193) _q saladin;do something ~~~~~~ 03-04
 _u book _t;middle name pride _t;keichitsu;dissociative identity disorder _k;_w absinthe _t;_x piran's _t;arthur oliner's _v ~~~~ 03-05
 dentists _t;dhulendi;dress _t;frozen food _t;(a-1475) _p michelangelo;namesake _t;the _t _, dude;european _t _, righteous ~~~~~~ 03-06
@@ -212,7 +212,7 @@ lipstick _t;_u tiger _t;chicken wing _t;(a-1890) _q vincent van gogh;rain _t;(a-
 cheesecake _t;_u friendship _t;paperback book _t;(a-762) _r baghdad;father in law _t;the _. _, southern delta aquariid _} [zod] ~~~ 30
 avocado _t;mutt _t;ranger _t;uncommon instrument _t;sysadmins _t;bubblegum _t;ka hae hawai'i _t;_. _, alpha capricornid _} [zod] ~~ 31
 girl friends _t;_u friendship _t;childfree _t;respect _7 parents;planning _t;pachamama raymi;lammas;freyfaxi;<s=lughnasadh|imbolic ~~~
-_u beer _t;coloring book _t;ice cream sandwich _t;_u _m _t _, roma holocaust;harvest fest;rap _t;elisha gray's _v;nebuta;llamas! ~~ 02
+_u beer _t;coloring book _t;ice cream sandwich _t;_u _m _t _, roma holocaust;harvest fest;rap _t;elisha gray's _v;nebuta;llamas! / ~~~
 disc golf _t;watermelon _t;white wine _t;joseph paxton's _v;maggie kuhn's _v;esther _t;cloves syndrome _k;nebuta;kanto ~~~~~~~~~ 08-03
 coast guard _t;_u clouded leopard _t;_z chip cookie _t;service dog _j;barak obama's _v;(a-1693) _] champagne;john venn's _v ~~~~ 08-04
 work like a dog _t;underwear _t;oyster _t;(a-70) the destruction _, second temple;neil armstrong's _v;dashcam _t ~~~~~~~~~~~~~~~ 08-05
@@ -262,7 +262,7 @@ australian citizenship _t;constitution _t;country music _t;empire _t;kanya sankr
 _s love _t;cheeseburger _t;hojoya _@;a _t for dancing;_u water monitoring _t;foucault's _v;hug a greeting card writer;_u equal pay _t 
 butterscotch pudding _t;talk like a pirate _t;(a-634) the seige of damascus;(a-1982) the _s emoji was sent;aortic dissection _k ~~~ 19
 concussion _k;aki higan;pepperoni pizza _t;(a-1996) _q paul erdos;(a-1870) the unification of italy;_u cleanup _t;string cheese _t ~~~
-_u peace _t;gratitude _t;ba dee ya/say do you remember?;aki higan;chai _t;h g wells' _v;aki shanichi;equinox;apex _t ~~~~~~~~~~~ 09-21
+_u peace _t;gratitude _t;ba dee ya/say do you remember? / ;aki higan;chai _t;h g wells' _v;aki shanichi;equinox;apex _t ~~~~~~~~ 09-21
 white _z _t;rhino _t;businesswomens _t;_u car free _t;aki higan;hobbit _t;(a-1888) _y the _w geographic magazine ~~~~~~~~~~~~~~~ 09-22
 shubun;aki higan;_u sign language _t;(a-1846) _A neptune;celebrate bisexuality _t;grito de lares;american pot pie _t ~~~~~~~~~~~ 09-23
 punctuation _t;aki higan;jim henson's _v;save the koala _t;(a-787) the second council of nicaea;bollywood _t;gerolamo cardano's _v ~~~
@@ -312,7 +312,7 @@ nacho _t;love _7 lawyer _t;saxaphone _t;_u _t for preventing the exploitation _,
 hug a bear;bittersweet _z with almonds _t;ritto;(a-1878) _p lise meitner;pancho barnes _t;_u circumpolar inuit _t;tokhu emong ~~ 11-07
 cook something bold and pungent;tongue twister _t;pianist _t;urban planning _t;steam _t;cappuccino _t;radiology _t;dorothy day's _v ~~
 chaos never dies;microtia _k;_u freedom _t;carl sagan's _v;_u adoption _t;dia de los natitas;scrapple _t;sigrid's _t ~~~~~~~~~~~ 11-09
-can you tell me how to get to sesame street?;vanilla cupcake _t;_u _t of science for peace and development ~~~~~~~~~~~~~~~~~~~~~ 11-10
+can you tell me how to get to sesame street? / ;vanilla cupcake _t;_u _t of science for peace and development ~~~~~~~~~~~~~~~~~~ 11-10
 origami _t;armistice _t;_m _t;veterans _t;_: the einherjar;pepero _t;jim and amy's anniversary;pocky no hi;eleven eleven ~~~~~~~ 11-11
 it's _N hour _1;french dip _t;_u pneumonia _t;(a-1817) _p baha'u'llah;fancy rat and mouse _t;_. _, northern taurid _} [zod] ~~~~ 11-12
 _u kindness _t;indian pudding _t;symphonic metal _t;(a-1940) the release of fantasia;robert louis stevenson's _v;hug a musician ~~~ 13
@@ -342,7 +342,7 @@ miners _t;_: _x nicholas;advent;gaspacho _t;_t of _m and action on violence agai
 cotton candy _t;disney _t;pearl harbor _t;_%;taisetsu;(a-2020) _q chuck yeager;_u civil aviation _t;_t _, little candles ~~~~~~~ 12-07
 pretend to be a time traveler;lard _t;bodhi;_: the immaculate conception;advent;(a-1980) _q john lennon;_. _, monocerotid _} [zod] ~~~
 techno _t;_u anti-corruption _t;_%;pastry _t;christmas card _t;grace hopper's _v;llama _t;egill skallagrimsson _m ~~~~~~~~~~~~~~ 12-09
-lager _t;human rights _t;advent;nobel prize _t;_u animal rights _t;ada lovelace's _v;nobeldagen;dewey decimal? /do we ever! ~~~~ 12-10
+lager _t;human rights _t;advent;nobel prize _t;_u animal rights _t;ada lovelace's _v;nobeldagen;dewey decimal? /do we ever! / ~~ 12-10
 _u mountain _t;bagel _t;_%;(a-1198) _q averroes;the _. _, sigma hydrid _} [zod];(a-361) julian the apostate entered constantinople ~~~
 poinsettia _t;shareware _t;advent;_u _t of neutrality;build a gingerbread house;(a-1917) _r boys town;frank sinatra's _v;dingaling _t 
 violin _t;hot cocoa _t;_x lucy's _t;salgirah;_%;universal health coverage _t;elizabeth alexander's _v;_t _, horse;bear _t ~~~~~~ 12-13
@@ -734,7 +734,7 @@ _w pawpaw _t ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 _u grenache _t;_w tradesmen _t;pow mia recognition _t;park-ing _t ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ third friday in september x
 eat an apple;_u coastal cleanup _t;red panda _t;dance and gymnastics _t;cleanup _t;park-ing _t ~~~~~~~~~ third saturday in september x
 _w familiy _t ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ fourth monday in september x
-_w voter registration _t;are you registered to vote? ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ fourth tuesday in september x
+_w voter registration _t;are you registered to vote? / ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ fourth tuesday in september x
 native american _t;brave _t ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ fourth friday in september x
 _u rabbit _t;_w hunting and fishing _t ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ fourth saturday in september x
 _u daughters _t ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ fourth sunday in september x
