@@ -54,6 +54,8 @@ Byte Number: 1111112222222222333333333344444444445555555555666666666677777777778
 !M=9,d=3 (a-2026) the performance of the conference of the birds ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
 !M=9,d=4 (a-2026) beat kitty played at sophista-pirates ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
 
+!M=1 my resolution for this year/is to finish resolutions from last year/which were derailed because/the year before was really hard ~
+!M=12 sacrificing your enemies to a harvest goddess on solstice/may not solve all of your problems but/it will solve some of them ~~~~
 (a-1270) the fall of the zagwe dynasty ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 (a-1913) the scramble for africa ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 (a-1920) the fall of the dervish state ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -63,18 +65,24 @@ Byte Number: 1111112222222222333333333344444444445555555555666666666677777777778
 
 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <G=+14132,+038720 king ezana's stele ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+<G=+51751,-000343 the cathedral and abbey church of saint alban ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <G=-39296,+174065 mount taranaki ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <R=2-20 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 <R=2-20 <?years|months|days|hours|minutes|seconds to go ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 a better world is at hand ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+a tree grows deep roots only when/the wind keeps beating against it ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 0429
 a quiet day ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+all of this rage was once hope ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 an engineering team's temporary fix/just turned <R=9-29 years old today ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 as we journey toward the light ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 as we make our way toward a <?better|brighter future ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 be quiet near a little stream/and just listen ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $qst 0611
+even as the world burns/people still long for warmth ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 fifty six hundred years since the writing/of the first known breakup letter ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $lnf
+five hundred million years since texas and antarctica/were connected to each other ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 haec olim meminisse iuvabit ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1075
+i don't know what tomorrow holds but/i know i want you there ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 i have shed my skin so many times/that the graveyards must be full/of all the people i used to be ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 if i die before you do don't go to my grave/go to a rave/and remember how much i loved to dance/despite being so bad at it ~~~~~~ $brc
 if you are reading this/there is still enough time and/it hasn't happened yet ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -86,14 +94,16 @@ make mistakes that give you stories/take chances that make you nervous/say yes t
 meet me in the middle says the unjust man/you take a step toward him/he takes a step back/meet me in the middle says the unjust man ~~
 oh the times we've had! / ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
 on the days that you can only remember/what you got wrong/borrow my memories of you/it's mostly you laughing ~~~~~~~~~~~~~~~~~~~~~~~~~
+one thousand years since angus macfife the first/established the kingdom of dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
 only <R=2-20 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 only <R=2-20 <?years|months|days|hours|minutes|seconds to go ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 prior to an example of the poincare recurrence paradox ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+some call it arson but i call it/setting healthy boundaries ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
 somewhere someone is telling the story/of the worst year of their life/and you are the good part ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 stay angry/stay together/stay smart ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $dcc
-twelve hundred years since angus macfife the first/established the kingdom of dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
 twelve hundred years until angus macfife the twenty third/establishes the kingdom of space dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
 what is not meant for you will disappoint you/a thousand times/until you understand its meaning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+when a man's body grows numb we pity him/but when his soul grows numb/we call it strength ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 0917
 yes the hell and yes the wars and wreckage/but you cannot save a life if you are broken/you are not betraying anyone by choosing joy ~
 you are dangerous when you make art/because when you find your crack in the concrete/your flowers can no longer be stopped ~~~~~~~~~~~
 you are missed in ways that you will never know ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
