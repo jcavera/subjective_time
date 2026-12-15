@@ -34,115 +34,13 @@ HW targets from Waveshare (all have ESP32-S3R8, 8MB PSRAM, 16MB flash unless not
     ESP32-S3-Touch-AMOLED-1.75-G:   16MB flash, 1.75", 466x466 QSPI (w GPS)
     ESP32-S3-LCD-4:                 16MB flash, 4.00", 480x480 QSPI (square)
 
-fix to update_me in app_main.py:
-        att = "     "                                                           ## format the attribution line
-        if ((img == 'qst') && (a.attrib == 0)): att = "quest"
-        if (a.attrib > 0): att = "{0:05}".format(a.attrib)
-        now = "[ " + att + " ]"
-
 *** rebaseline voyager 1 distance to one light day on 2026-11-18
 *** last full weekend of July: gilroy garlic festival
 *** Macro for advent? Then remove "advent" from macro.txt and replace with the macro.
 
-1075  Latin: one day we'll look back on this and smile
-
 Byte Number: 1111112222222222333333333344444444445555555555666666666677777777778888888888999999999900000000001111111111222222222233333
 12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234
 
-!M=12,d=11 (a-2026) the death of punch-kun ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-!M=7,d=6 (a-1842) ippolito caffi painted the total eclipse of the sun in venice ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-!M=9,d=28 (a-1924) a douglas world cruiser completed its first circumnavigation ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-!M=9,d=3 (a-2026) the performance of the conference of the birds ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
-!M=9,d=4 (a-2026) beat kitty played at sophista-pirates ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
-
-!M=1 my resolution for this year/is to finish resolutions from last year/which were derailed because/the year before was really hard ~
-!M=12 sacrificing your enemies to a harvest goddess on solstice/may not solve all of your problems but/it will solve some of them ~~~~
-h<1 when the clock struck twelve the magic faded/but the courage and kindness turned into/the kind of light that doesn't go out ~~~~~~
-(a-1270) the fall of the zagwe dynasty ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-(a-1443) king sejong invented hangul ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-(a-1913) the scramble for africa ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-(a-1920) the fall of the dervish state ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-(a-1925) canadian engineers started to wear iron rings/to remind them to double check/their load calculations ~~~~~~~~~~~~~~~~~~~~~~~~
-(a-1963) the golden age of hollywood ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-(a-445) the passing of lex de conubio patrum et plebis ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-(a-449) the establisment of the twelve tables ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-<?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=+14132,+038720 king ezana's stele ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=+20628,-098988 grutas de tolantongo ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=+48170,-121686 the three fingers lookout ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=+51751,-000343 the cathedral and abbey church of saint alban ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=+64022,-021211 reykjadalur hot springs ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=-36882,+175820 hot water beach ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=-39296,+174065 mount taranaki ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<G=-39502,-071875 termas geometricas ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<R=2-20 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-<R=2-20 <?years|months|days|hours|minutes|seconds to go ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-a better world is at hand ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-a tree grows deep roots only when/the wind keeps beating against it ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 0429
-a quiet day ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-all of this rage was once hope ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-all the late nights and restarts/and rough drafts that brought you here/now the train arrives and/the pages unfold ~~~~~~~~~~~~~~~~~~~
-an engineering team's temporary fix/just turned <R=9-29 years old today ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-as we journey toward the light ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-as we make our way toward a <?better|brighter future ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-be quiet near a little stream/and just listen ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $qst 0611
-build your life one act at a time/and be satisfied when each/plays its part ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 0539
-don't try to age with grace/age with mischief and audacity/and with good stories to tell ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-even as the world burns/people still long for warmth ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-fifty six hundred years since the writing/of the first known breakup letter ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $lnf
-five hundred million years since texas and antarctica/were connected to each other ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-haec olim meminisse iuvabit ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1075
-he could have become everything that hurt him/instead he became everything that he needed ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-how long will you keep running from/something that lives inside you? / ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $qst
-i am so proud of you ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-i don't know if we'll be okay/only time will tell ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-i don't know what tomorrow holds but/i know i want you there ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-i have shed my skin so many times/that the graveyards must be full/of all the people i used to be ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-if i die before you do don't go to my grave/go to a rave/and remember how much i loved to dance/despite being so bad at it ~~~~~~ $brc
-if you are reading this/there is still enough time and/it hasn't happened yet ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-if you knew how much i talked about you/how i light up when i think about you/you would be the most confident person/in the world ~~~~
-if you judged a tree in winter/you'd never believe in spring ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-in the midst of a lonely midwestern highway/a billboard says something is happening ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-it's only a loss if you give up/otherwise it's an attempt ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-leave your window open for the impossible/it has terrible timing but excellent intentions ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $qst 1057
-let them look/you didn't spend all that time in the dark/clawing your way back to the surface/just to stay small for their comfort ~~~
-live long enough to become deeply fond of the parts of you/that used to make you feel ashamed ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-love will always find a way to flourish ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-make mistakes that give you stories/take chances that make you nervous/say yes to things that make your life/a little bigger ~~~~~~~~~
-make your corner of this planet as weird as you want it/geek out in every way your quirky heart desires/don't hide the ways you are ~~
-may it be fortunate to you in all your works and ways ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-meet me in the middle says the unjust man/you take a step toward him/he takes a step back/meet me in the middle says the unjust man ~~
-oh the times we've had! / ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
-on the days that you can only remember/what you got wrong/borrow my memories of you/it's mostly you laughing ~~~~~~~~~~~~~~~~~~~~~~~~~
-one thousand years since angus macfife the first/established the kingdom of dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
-only <R=2-20 <?years|months|days|hours|minutes|seconds <?after|away|remaining|since|until ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-only <R=2-20 <?years|months|days|hours|minutes|seconds to go ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-out of suffering have emerged the strongest souls/the most massive characters are/seared with scars ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 0574
-people will tell you that you have changed/like it's a warning label/like shedding the skin that was binding you/was somehow a crime ~
-prior to an example of the poincare recurrence paradox ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-she could have become everything that hurt her/instead she became everything that she needed ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-sinners judging sinners for sinning differently/as if the way to heaven is a heart full of hate/and a stone in each hand ~~~~~~~~~~~~~
-so... will you join us this time? / ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-some call it arson but i call it/setting healthy boundaries ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $brc
-somewhere someone is telling the story/of the worst year of their life/and you are the good part ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-stay angry/stay together/stay smart ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $dcc
-the thing that you are scared to start/may be the very thing that/you were made for ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ $qst
-their shadows etch sacred geometry while/stained glass dancers flood the room/tracing ancient tales in liquid light ~~~~~~~~~~~~~ $mon
-they could have become everything that hurt them/instead they became everything that they needed ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-to every seeker your book has been waiting/and when your heart is open/it will show you the way/find your answer within ~~~~~~~~~~~~~~
-twelve hundred years until angus macfife the twenty third/establishes the kingdom of space dundee ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 1034
-welcome back! /i'm so happy that you're here! / ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-what is not meant for you will disappoint you/a thousand times/until you understand its meaning ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-when a man's body grows numb we pity him/but when his soul grows numb/we call it strength ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ 0917
-where do thoughts go at night? /the mind wanders and goes places it hasn't been/and the moon paves the way ~~~~~~~~~~~~~~~~~~~~~~~~~~~
-wood climbs toward the chime/numbers glow softly at dusk/this hour is a stone in the spire/keep it ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-yes the hell and yes the wars and wreckage/but you cannot save a life if you are broken/you are not betraying anyone by choosing joy ~
-you are allowed to bloom wildly/into what you were meant to be ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-you are dangerous when you make art/because when you find your crack in the concrete/your flowers can no longer be stopped ~~~~~~~~~~~
-you are missed in ways that/you will never know ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-you are not in trouble and/no one is mad at you ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
 Byte Number: 1111112222222222333333333344444444445555555555666666666677777777778888888888999999999900000000001111111111222222222233333
 12345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234
