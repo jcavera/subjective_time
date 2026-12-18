@@ -251,17 +251,13 @@ class App ():
         on_playa   = (self.cfg.playa) or (self.c.tz == 452)
         a = self.p.fetch(self.c, on_playa)                                      ## fetch the next message
         
-        att = "     "                                                           ## format the attribution line
-        if ((img == 'qst') && (a.attrib == 0)): att = "quest"
-        if (a.attrib > 0): att = "{0:05}".format(a.attrib)
-        now = "[ " + att + " ]"
         img = a.bg_img                                                          ## set the background image
         if (img in imgs):
             self.update_background(self.cfg.img_dir + img + ".jpg")
         else:
             self.update_background("")
         att = "     "                                                           ## format the attribution line
-        if ((img == 'qst') && (a.attrib == 0)): att = "quest"
+        if ((img == 'qst') & (a.attrib == 0)): att = "quest"
         if (a.attrib > 0): att = "{0:05}".format(a.attrib)
         now = "[ " + att + " ]"
         
